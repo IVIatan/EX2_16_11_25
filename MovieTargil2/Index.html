@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies Ajax</title>
+    <script type="module" src="./Index.js"></script>
+
+    <style>
+        .card {
+            border: 1px solid #ccc;
+            margin: 8px 0;
+            padding: 8px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Movies System</h1>
+
+    <p id="time"></p>
+
+    <button id="btn_showAll">Show All Movies</button>
+    <div id="movies_list"></div>
+
+    <hr />
+
+    <div>
+        <input type="number" placeholder="Movie ID" id="wish_movie_id" />
+        <button id="btn_addToWish">Add To Wish List</button>
+    </div>
+
+    <hr />
+
+    <div>
+        <input type="number" placeholder="Min Rating" id="rating_input" />
+        <button id="btn_filterRating">Filter By Rating</button>
+    </div>
+
+    <div id="rating_results"></div>
+
+    <hr />
+
+    <div>
+        <input type="number" placeholder="Max Duration" id="duration_input" />
+        <button id="btn_filterDuration">Filter By Duration</button>
+    </div>
+
+    <div id="duration_results"></div>
+
+    <hr />
+
+    <button id="btn_loadWish">Load Wish List</button>
+    <div id="wishlist"></div>
+
+</body>
+
+</html>
+
+
