@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\matan\\Desktop\\\u05DE\u05EA\u05DF\\\u05E2\u05D1\u05D5\u05D3\u05D5\u05EA \u05DC\u05D4\u05D2\u05E9\u05D4 - \u05E9\u05D9\\MovieEX1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{877F7060-2D00-4A60-AEF2-0B7CF7F3E1D6}|MovieEX1.csproj|c:\\users\\matan\\desktop\\\u05DE\u05EA\u05DF\\\u05E2\u05D1\u05D5\u05D3\u05D5\u05EA \u05DC\u05D4\u05D2\u05E9\u05D4 - \u05E9\u05D9\\movieex1\\controllers\\castcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{877F7060-2D00-4A60-AEF2-0B7CF7F3E1D6}|MovieEX1.csproj|solutionrelative:controllers\\castcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{877F7060-2D00-4A60-AEF2-0B7CF7F3E1D6}|MovieEX1.csproj|c:\\users\\matan\\desktop\\\u05DE\u05EA\u05DF\\\u05E2\u05D1\u05D5\u05D3\u05D5\u05EA \u05DC\u05D4\u05D2\u05E9\u05D4 - \u05E9\u05D9\\movieex1\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{877F7060-2D00-4A60-AEF2-0B7CF7F3E1D6}|MovieEX1.csproj|solutionrelative:controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{877F7060-2D00-4A60-AEF2-0B7CF7F3E1D6}|MovieEX1.csproj|c:\\users\\matan\\desktop\\\u05DE\u05EA\u05DF\\\u05E2\u05D1\u05D5\u05D3\u05D5\u05EA \u05DC\u05D4\u05D2\u05E9\u05D4 - \u05E9\u05D9\\movieex1\\models\\cast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{877F7060-2D00-4A60-AEF2-0B7CF7F3E1D6}|MovieEX1.csproj|solutionrelative:models\\cast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{877F7060-2D00-4A60-AEF2-0B7CF7F3E1D6}|MovieEX1.csproj|c:\\users\\matan\\desktop\\\u05DE\u05EA\u05DF\\\u05E2\u05D1\u05D5\u05D3\u05D5\u05EA \u05DC\u05D4\u05D2\u05E9\u05D4 - \u05E9\u05D9\\movieex1\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{877F7060-2D00-4A60-AEF2-0B7CF7F3E1D6}|MovieEX1.csproj|solutionrelative:models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CastController.cs",
+              "DocumentMoniker": "C:\\Users\\matan\\Desktop\\\u05DE\u05EA\u05DF\\\u05E2\u05D1\u05D5\u05D3\u05D5\u05EA \u05DC\u05D4\u05D2\u05E9\u05D4 - \u05E9\u05D9\\MovieEX1\\Controllers\\CastController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CastController.cs",
+              "ToolTip": "C:\\Users\\matan\\Desktop\\\u05DE\u05EA\u05DF\\\u05E2\u05D1\u05D5\u05D3\u05D5\u05EA \u05DC\u05D4\u05D2\u05E9\u05D4 - \u05E9\u05D9\\MovieEX1\\Controllers\\CastController.cs",
+              "RelativeToolTip": "Controllers\\CastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T11:54:15.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cast.cs",
+              "DocumentMoniker": "C:\\Users\\matan\\Desktop\\\u05DE\u05EA\u05DF\\\u05E2\u05D1\u05D5\u05D3\u05D5\u05EA \u05DC\u05D4\u05D2\u05E9\u05D4 - \u05E9\u05D9\\MovieEX1\\Models\\Cast.cs",
+              "RelativeDocumentMoniker": "Models\\Cast.cs",
+              "ToolTip": "C:\\Users\\matan\\Desktop\\\u05DE\u05EA\u05DF\\\u05E2\u05D1\u05D5\u05D3\u05D5\u05EA \u05DC\u05D4\u05D2\u05E9\u05D4 - \u05E9\u05D9\\MovieEX1\\Models\\Cast.cs",
+              "RelativeToolTip": "Models\\Cast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T11:53:18.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MoviesController.cs",
+              "DocumentMoniker": "C:\\Users\\matan\\Desktop\\\u05DE\u05EA\u05DF\\\u05E2\u05D1\u05D5\u05D3\u05D5\u05EA \u05DC\u05D4\u05D2\u05E9\u05D4 - \u05E9\u05D9\\MovieEX1\\Controllers\\MoviesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MoviesController.cs",
+              "ToolTip": "C:\\Users\\matan\\Desktop\\\u05DE\u05EA\u05DF\\\u05E2\u05D1\u05D5\u05D3\u05D5\u05EA \u05DC\u05D4\u05D2\u05E9\u05D4 - \u05E9\u05D9\\MovieEX1\\Controllers\\MoviesController.cs",
+              "RelativeToolTip": "Controllers\\MoviesController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:57:54.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\matan\\Desktop\\\u05DE\u05EA\u05DF\\\u05E2\u05D1\u05D5\u05D3\u05D5\u05EA \u05DC\u05D4\u05D2\u05E9\u05D4 - \u05E9\u05D9\\MovieEX1\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\matan\\Desktop\\\u05DE\u05EA\u05DF\\\u05E2\u05D1\u05D5\u05D3\u05D5\u05EA \u05DC\u05D4\u05D2\u05E9\u05D4 - \u05E9\u05D9\\MovieEX1\\Models\\Movie.cs",
+              "RelativeToolTip": "Models\\Movie.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T09:56:44.624Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

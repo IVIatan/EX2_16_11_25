@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\MovieEX1.props" />
+</Project>

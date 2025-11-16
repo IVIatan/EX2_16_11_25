@@ -1,0 +1,64 @@
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\MovieEX1.csproj.AssemblyReference.cache
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\MovieEX1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\MovieEX1.AssemblyInfoInputs.cache
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\MovieEX1.AssemblyInfo.cs
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\MovieEX1.csproj.CoreCompileInputs.cache
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\MovieEX1.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\MovieEX1.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\bin\Debug\net8.0\appsettings.json
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\bin\Debug\net8.0\MovieEX1.exe
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\bin\Debug\net8.0\MovieEX1.deps.json
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\bin\Debug\net8.0\MovieEX1.runtimeconfig.json
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\bin\Debug\net8.0\MovieEX1.dll
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\bin\Debug\net8.0\MovieEX1.pdb
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\staticwebassets\msbuild.MovieEX1.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\staticwebassets\msbuild.build.MovieEX1.props
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.MovieEX1.props
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.MovieEX1.props
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\scopedcss\bundle\MovieEX1.styles.css
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\MovieEX1.csproj.Up2Date
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\MovieEX1.dll
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\refint\MovieEX1.dll
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\MovieEX1.pdb
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\MovieEX1.genruntimeconfig.cache
+C:\Users\matan\Desktop\מתן\עבודות להגשה - שי\MovieEX1\obj\Debug\net8.0\ref\MovieEX1.dll
+C:\Users\matan\Desktop\MovieEX1\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\matan\Desktop\MovieEX1\bin\Debug\net8.0\appsettings.json
+C:\Users\matan\Desktop\MovieEX1\bin\Debug\net8.0\MovieEX1.exe
+C:\Users\matan\Desktop\MovieEX1\bin\Debug\net8.0\MovieEX1.deps.json
+C:\Users\matan\Desktop\MovieEX1\bin\Debug\net8.0\MovieEX1.runtimeconfig.json
+C:\Users\matan\Desktop\MovieEX1\bin\Debug\net8.0\MovieEX1.dll
+C:\Users\matan\Desktop\MovieEX1\bin\Debug\net8.0\MovieEX1.pdb
+C:\Users\matan\Desktop\MovieEX1\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\matan\Desktop\MovieEX1\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\matan\Desktop\MovieEX1\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\matan\Desktop\MovieEX1\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\MovieEX1.csproj.AssemblyReference.cache
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\MovieEX1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\MovieEX1.AssemblyInfoInputs.cache
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\MovieEX1.AssemblyInfo.cs
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\MovieEX1.csproj.CoreCompileInputs.cache
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\MovieEX1.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\MovieEX1.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\staticwebassets\msbuild.MovieEX1.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\staticwebassets\msbuild.build.MovieEX1.props
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.MovieEX1.props
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.MovieEX1.props
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\scopedcss\bundle\MovieEX1.styles.css
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\MovieEX1.csproj.Up2Date
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\MovieEX1.dll
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\refint\MovieEX1.dll
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\MovieEX1.pdb
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\MovieEX1.genruntimeconfig.cache
+C:\Users\matan\Desktop\MovieEX1\obj\Debug\net8.0\ref\MovieEX1.dll

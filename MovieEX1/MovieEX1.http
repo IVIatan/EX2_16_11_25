@@ -1,0 +1,6 @@
+@MovieEX1_HostAddress = http://localhost:5081
+
+GET {{MovieEX1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

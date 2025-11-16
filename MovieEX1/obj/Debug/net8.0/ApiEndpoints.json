@@ -1,0 +1,54 @@
+[
+  {
+    "ContainingType": "MovieEX1.Controllers.CastController",
+    "Method": "Get",
+    "RelativePath": "api/Cast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MovieEX1.Controllers.CastController",
+    "Method": "Post",
+    "RelativePath": "api/Cast",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "C",
+        "Type": "MovieEX1.Models.Cast",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MovieEX1.Controllers.MoviesController",
+    "Method": "Get",
+    "RelativePath": "api/Movies",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MovieEX1.Controllers.MoviesController",
+    "Method": "Post",
+    "RelativePath": "api/Movies",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "m",
+        "Type": "MovieEX1.Models.Movie",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
